@@ -9,7 +9,7 @@ export class UserdataService {
     return[
       { name: "Mobile", branch: "Samsung", price: "25000" },
       { name: "Laptop", branch: "Asus", price: "70000" },
-      { name: "Desktop", branch: "Rysen", price: "50000" },
+      { name: "Desktop", branch: "Ryzen", price: "50000" },
     ]
   }
 }
